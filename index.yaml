@@ -798,6 +798,13 @@ entries:
     version: 5.3.0
   hocs-info-service:
   - apiVersion: v2
+    created: "2026-12-17T17:51:46.067877259Z"
+    digest: 0de8f58b8817248c7b68fe9c2efe15c2a45c5eed1d35f016cb195d23cccea53a
+    name: hocs-info-service
+    urls:
+    - https://github.com/UKHomeOffice/hocs-helm-charts/releases/download/hocs-info-service-2.5.1/hocs-info-service-2.5.1.tgz
+    version: 2.5.1
+  - apiVersion: v2
     created: "2026-11-12T10:29:41.489661499Z"
     digest: 46f4e473efc96250f4052b8604caa64279637d28009560f6642664e89737d9cf
     name: hocs-info-service
@@ -1588,4 +1595,4 @@ entries:
     urls:
     - https://github.com/UKHomeOffice/hocs-helm-charts/releases/download/hocs-workflow-4.1.2/hocs-workflow-4.1.2.tgz
     version: 4.1.2
-generated: "2026-11-12T10:29:41.489852615Z"
+generated: "2026-12-17T17:51:46.068240534Z"
